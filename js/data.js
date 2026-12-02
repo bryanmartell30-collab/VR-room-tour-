@@ -400,7 +400,7 @@ var APP_DATA = {
   emoji: '🖨️',
 
   initialViewParameters: {
-    yaw: 0.9,
+    yaw: 0.7,
     pitch: 0,
     fov: 1.4
   },
@@ -436,14 +436,14 @@ var APP_DATA = {
   emoji: '🖨️',
 
   initialViewParameters: {
-    yaw: -3.5,
+    yaw: -3.8,
     pitch: 0,
     fov: 1.4
   },
 
   linkHotspots: [
     {
-      yaw: -4,
+      yaw: -4.5,
       pitch: 0.5,
       rotation: 0,
       target: 'maker-space-3d-print-room',
@@ -832,7 +832,7 @@ infoHotspots: [
 
   linkHotspots: [
     {
-      yaw: -3.2,
+      yaw: 0.5,
       pitch: 0.5,
       rotation: 0,
       target: 'ecg-cross-section-near',
@@ -868,14 +868,14 @@ infoHotspots: [
 
   linkHotspots: [
     {
-      yaw: -2.5,
+      yaw: 0.4,
       pitch: 0.5,
       rotation: 0,
       target: 'ecg-entrance',
       label: 'Previous Area'
     },
     {
-      yaw: 0.5,
+      yaw: -2.6,
       pitch: 0.5,
       rotation: 0,
       target: 'ecg-point-2',
