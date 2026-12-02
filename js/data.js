@@ -191,7 +191,7 @@ var APP_DATA = {
 
   linkHotspots: [
     {
-      yaw: 0.6,
+      yaw: -0.7,
       pitch: 0.5,
       rotation: 0,
       target: 'maker-space-entrance-point-1',
@@ -227,14 +227,14 @@ var APP_DATA = {
 
   linkHotspots: [
     {
-      yaw: -4,
+      yaw: -4.,
       pitch: 0.5,
       rotation: 0,
       target: 'maker-space-entrance-point-2',
       label: 'Previous Area'
     },
     {
-      yaw: 2.4,
+      yaw: -2.4,
       pitch: 0.5,
       rotation: 0,
       target: 'maker-space-laser-point-1',
