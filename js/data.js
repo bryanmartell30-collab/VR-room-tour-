@@ -832,7 +832,7 @@ infoHotspots: [
 
   linkHotspots: [
     {
-      yaw: 3.2,
+      yaw: -3.2,
       pitch: 0.5,
       rotation: 0,
       target: 'ecg-cross-section-near',
@@ -875,7 +875,7 @@ infoHotspots: [
       label: 'Previous Area'
     },
     {
-      yaw: -3,
+      yaw: 0.5,
       pitch: 0.5,
       rotation: 0,
       target: 'ecg-point-2',
@@ -1084,7 +1084,7 @@ infoHotspots: [
 
   linkHotspots: [
     {
-      yaw: 0.4,
+      yaw: -0.4,
       pitch: 0.5,
       rotation: 0,
       target: 'ecg-point-6',
